@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/ship42-wordmark-dark.svg">
-    <img src="docs/assets/ship42-wordmark.svg" alt="Ship42" width="360">
+    <img src="docs/assets/ship42-wordmark.svg" alt="Ship42" width="220">
   </picture>
 </p>
 
-# Développement d'application back end : Ship42
+<h1 align="center">Développement d'application back end : Ship42</h1>
 
 Ce dépôt accompagne le module **DAB** (Développement d'application back end) de la formation **Développeur web back end** (X77) de l'IFAPME, classe 2026-27 du lundi soir.
 

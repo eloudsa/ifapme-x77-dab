@@ -1,11 +1,11 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../docs/assets/ship42-wordmark-dark.svg">
-    <img src="../docs/assets/ship42-wordmark.svg" alt="Ship42" width="280">
+    <img src="../docs/assets/ship42-wordmark.svg" alt="Ship42" width="180">
   </picture>
 </p>
 
-# Ship42
+<h1 align="center">Ship42</h1>
 
 L'application construite pendant le cours : l'API d'un transporteur de colis (suivi, envois, tarification), en Java 25 et Spring Boot 4.2.
 
