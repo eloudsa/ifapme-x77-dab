@@ -13,6 +13,8 @@ Pendant tout le cours, vous construisez une seule application : **Ship42**, l'AP
 
 ## Avant la première séance
 
+Découvrez l'application finale avec le livret du chapitre 0 : [`docs/dab-ch-00-decouvrir.pdf`](docs/dab-ch-00-decouvrir.pdf). Il présente les écrans de Ship42, ses règles métier, son architecture et ce que chaque chapitre ajoute. Il ne contient aucun exercice.
+
 Installez et vérifiez votre poste avec le livret Setup : [`docs/dab-setup.pdf`](docs/dab-setup.pdf). Il décrit l'installation sous macOS, Linux et Windows, et se termine par une check-list. Vous avez besoin :
 
 - du JDK 25 ;
